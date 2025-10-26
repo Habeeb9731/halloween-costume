@@ -1,0 +1,5 @@
+{
+  "name": "Spookify Me: AI Costume Generator",
+  "description": "Upload your photo and use AI to transform yourself with creative Halloween costumes. Enter a text prompt or choose a preset style to see yourself as a vampire, zombie, fairy, and more!",
+  "requestFramePermissions": []
+}
